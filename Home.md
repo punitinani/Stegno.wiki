@@ -1,0 +1,1 @@
+Image stenography tool that can encrypt text into image using the ASCII values of  characters into RGB Color sequence .
